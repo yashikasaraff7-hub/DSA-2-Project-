@@ -1,0 +1,11 @@
+Test ID,Network / setup,Source,Destination,Expected,Reason
+T1,Mumbai->Delhi; Delhi->Bengaluru; Bengaluru->Chennai; Kolkata->Mumbai,Mumbai,Delhi,REACHABLE,Direct flight
+T2,Same demo network,Mumbai,Chennai,REACHABLE,Three directed edges / two transfers
+T3,Same demo network,Chennai,Kolkata,NOT REACHABLE,No directed path
+T4,Same demo network,Kolkata,Chennai,REACHABLE,Kolkata->Mumbai->Delhi->Bengaluru->Chennai
+T5,Same demo network,Mumbai,Mumbai,REACHABLE,Zero-flight self-reachability convention
+T6,Same demo network,Delhi,Kolkata,NOT REACHABLE,One-way direction does not reverse
+T7,Add isolated airport Pune,Pune,Mumbai,NOT REACHABLE,Disconnected airport
+T8,Add cycle A->B; B->C; C->A,A,C,REACHABLE,Cycle / multi-hop path
+T9,Add A->B only,B,A,NOT REACHABLE,One-way connection
+T10,Add airport with no outgoing flights,Chennai,Mumbai,NOT REACHABLE,No outgoing path in this network

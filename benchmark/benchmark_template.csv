@@ -1,0 +1,7 @@
+Vertices (V),Edges (E),Graph density / notes,BFS time (ms),DFS time (ms),Warshall time (ms),Correctness checks passed,Machine/compiler/flags
+10,15,Record generated graph type,,,,,
+50,100,Record generated graph type,,,,,
+100,250,Record generated graph type,,,,,
+200,500,Record generated graph type,,,,,
+500,1200,Record generated graph type,,,,,
+1000,3000,Record generated graph type,,,,,
